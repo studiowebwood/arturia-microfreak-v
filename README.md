@@ -75,3 +75,4 @@ Yes. Both share the same preset folder and can be open at the same time; changes
 Arturia and Microfreak are trademarks of Arturia. Windows is a trademark of Microsoft Corporation. This page describes the Windows desktop builds of the plugin; other platforms and formats are documented separately by the vendor.
 
 <!-- m:545cff652e -->
+
